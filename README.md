@@ -8,8 +8,7 @@
 <p align="center">
   <a href="https://t.me/+bgrawbGwm100ODZl">Telegram Official Channel</a> ·
   <a href="https://t.me/NGI_Studio">Studio Channel</a> ·
-  <a href="https://t.me/NRGOfficial_BOT">Telegram Bot</a> ·
-  <a href="https://www.tiktok.com/@icodex_official">TikTok Official</a>
+  <a href="https://t.me/NRGOfficial_BOT">Telegram Bot</a>
 </p>
 
 ---
