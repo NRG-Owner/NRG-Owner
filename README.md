@@ -37,3 +37,8 @@ Code editor, GitHub projects, IPA/DyLib/Web builder and AI Assistant — in one 
 <p align="center">
   Developer by NGI Studio · Developers by NrgOwner
 </p>
+
+<p align="center">
+  Copyright (c) 2026 NGI Studio (NRG). All rights reserved.<br>
+  Apple, iOS, Swift, GitHub, Telegram and Android are trademarks of their respective owners. Not affiliated with or endorsed by them.
+</p>
